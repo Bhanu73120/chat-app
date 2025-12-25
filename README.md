@@ -1,6 +1,1 @@
-
-Chat Frontend (React)
-
-Run:
-1. npm install
-2. npm start
+This project is a full-stack chat application featuring a React frontend and a Java Spring Boot backend. The frontend uses React functional components and hooks, with localStorage for user and session persistence, and communicates with the backend via REST API calls. The backend, built with Spring Boot, manages user authentication, multiple chat sessions per user, and stores chat history per session. Users can register, log in, start new chat sessions, and switch between them, with messages aligned visually based on the sender. The backend exposes endpoints to send messages and fetch chat history filtered by session and user. The app supports multiple users, persistent session management, and offers a clean, responsive UI. Future enhancements include integration with large language models (LLMs) for dynamic AI responses, database-backed persistence for scalability, real-time messaging via WebSocket, role-based authorization, file sharing, UI improvements, containerization with Docker and Kubernetes, and CI/CD pipeline automation. This structure aims to provide a scalable, user-friendly chat platform with easy extensibility for advanced features.
